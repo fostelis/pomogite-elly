@@ -1,0 +1,11 @@
+.godot/
+*.exe
+*.pck
+*.zip
+.DS_Store
+__pycache__/
+*.aux
+*.out
+*.toc
+*.log
+*.synctex.gz
